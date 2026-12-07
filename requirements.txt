@@ -3,3 +3,5 @@ uvicorn[standard]>=0.32
 pydantic-settings>=2.6
 sqlalchemy>=2.0
 anthropic>=1.0
+python-telegram-bot[job-queue]>=22,<23
+tzdata>=2024.1
